@@ -1,0 +1,10 @@
+card1
+card2
+card3
+card4
+card5
+card6
+addr1
+addr2
+P_emaildomain
+R_emaildomain
